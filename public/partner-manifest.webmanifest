@@ -1,0 +1,31 @@
+{
+  "id": "/partner",
+  "name": "Smart Solar Partner",
+  "short_name": "SolarPartner",
+  "description": "Field technician app for assigned solar cleaning jobs, GPS navigation, and before/after visit proof.",
+  "theme_color": "#b45309",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "start_url": "/partner",
+  "scope": "/partner",
+  "icons": [
+    {
+      "src": "/partner-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/partner-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/partner-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
